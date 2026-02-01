@@ -48,7 +48,7 @@ export function Hero() {
             transition={fadeInUp.transition}
             className="font-display font-bold text-xl sm:text-2xl lg:text-3xl xl:text-4xl text-foreground leading-[1.1] mb-6"
           >
-            <span className="block">Build Self-Healing Systems with Mickey AI</span>
+            <span className="block">Build Self-Healing Systems with Mask 64</span>
           </motion.h1>
 
           <motion.p

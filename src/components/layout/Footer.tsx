@@ -11,13 +11,13 @@ export function Footer() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
           className="flex items-center gap-2 font-display font-semibold text-lg text-foreground hover:text-primary transition-colors"
-          aria-label="Mickey AI - Home"
+          aria-label="Mask 64 - Home"
         >
           <Workflow className="h-6 w-6 text-primary" aria-hidden />
-          <span>Mickey AI</span>
+          <span>Mask 64</span>
         </a>
         <p className="text-muted-foreground text-sm text-center md:text-right">
-          © {new Date().getFullYear()} Mickey AI. Intelligent workflow automation for industrial operations.
+          © {new Date().getFullYear()} Mask 64. Intelligent workflow automation for industrial operations.
         </p>
       </div>
     </footer>

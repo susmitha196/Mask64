@@ -43,10 +43,10 @@ export function Header() {
           <Link
             href="/"
             className="flex items-center gap-2 font-display font-semibold text-xl text-foreground hover:text-primary transition-colors"
-            aria-label="Mickey AI - Home"
+            aria-label="Mask 64 - Home"
           >
             <Workflow className="h-8 w-8 text-primary" aria-hidden />
-            <span>Mickey AI</span>
+            <span>Mask 64</span>
           </Link>
 
           {!isDashboardPage && (
